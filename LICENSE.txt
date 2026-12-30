@@ -1,0 +1,21 @@
+Divan (دیوان) - Licence
+Copyright © 2026 Navid Reshadat. All rights reserved.
+
+1. You may download, install and use this version of Divan free of charge, at home and at work, on any number of computers.
+2. You may pass on the original, unchanged installer files free of charge.
+3. You may not change Divan, pass on a changed copy, take its name or logo for another product, sell it, or present it as your own work.
+4. Divan looks for new versions. The developer may require an update, after which an older version stops working until it is updated. Later versions may come under other terms, including paid ones; those terms are shown before you accept them.
+5. Divan contains third-party parts that keep their own licences. They are listed with their sources in THIRD-PARTY.txt, inside the program and on this page. Nothing here limits the rights those licences give you.
+6. You are responsible for what you download. Only download what you are allowed to.
+7. Divan is provided "as is", without any warranty. To the extent the law allows, the developer is not liable for any damage from its use.
+
+مجوز دیوان
+© ۲۰۲۶ نوید رشادت. همه حقوق محفوظ است.
+
+۱. این نسخه دیوان را می‌توانی رایگان دانلود، نصب و استفاده کنی؛ در خانه یا محل کار و روی هر چند کامپیوتر.
+۲. فایل‌های اصلی و دست‌نخورده نصب را می‌توانی رایگان به دیگران بدهی.
+۳. تغییر دادن دیوان، پخش نسخه تغییریافته، استفاده از نام یا لوگوی آن برای محصول دیگر، فروش آن یا معرفی آن به نام خودت مجاز نیست.
+۴. دیوان دنبال نسخه تازه می‌گردد. توسعه‌دهنده می‌تواند به‌روزرسانی را لازم کند و نسخه قدیمی تا به‌روزرسانی کار نمی‌کند. نسخه‌های بعدی ممکن است شرایط دیگری داشته باشند، از جمله پولی باشند؛ آن شرایط قبل از پذیرفتن نشان داده می‌شود.
+۵. بخش‌های متن‌باز دیوان مجوز خودشان را دارند. فهرست آن‌ها و منبعشان در THIRD-PARTY.txt است و این متن حقی را که آن مجوزها می‌دهند کم نمی‌کند.
+۶. مسئولیت چیزی که دانلود می‌کنی با خودت است. فقط چیزی را بگیر که اجازه‌اش را داری.
+۷. دیوان «همین‌طور که هست» عرضه می‌شود و ضمانتی ندارد. تا جایی که قانون اجازه می‌دهد، توسعه‌دهنده مسئول خسارت ناشی از استفاده از آن نیست.
